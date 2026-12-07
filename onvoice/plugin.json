@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "goldendoodle-onvoice",
+  "version": "0.1.0",
+  "description": "Your organization's brand voice from OnVoice by GoldenDoodle AI, loaded before your AI writes anything for your organization.",
+  "author": {
+    "name": "GoldenDoodle AI",
+    "email": "team@goldendoodleai.com"
+  },
+  "homepage": "https://goldendoodleai.com/onvoice",
+  "keywords": [
+    "brand voice",
+    "nonprofit",
+    "writing"
+  ]
+}

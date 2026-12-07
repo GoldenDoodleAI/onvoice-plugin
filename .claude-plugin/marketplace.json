@@ -1,0 +1,11 @@
+{
+  "name": "goldendoodle-ai",
+  "owner": { "name": "GoldenDoodle AI", "email": "team@goldendoodleai.com" },
+  "plugins": [
+    {
+      "name": "goldendoodle-onvoice",
+      "source": "./onvoice",
+      "description": "Your organization's brand voice from OnVoice, loaded before Claude writes for your organization."
+    }
+  ]
+}

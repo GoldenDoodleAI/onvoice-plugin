@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "goldendoodle-onvoice": {
-      "type": "http",
-      "url": "https://mcp.goldendoodleai.com/onvoice"
-    }
-  }
-}

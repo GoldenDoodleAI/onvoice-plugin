@@ -1,6 +1,6 @@
 # GoldenDoodle AI plugin
 
-The plugin for [GoldenDoodle AI](https://goldendoodleai.com/onvoice): your organization's brand voice, loaded before your AI writes anything for your organization.
+The plugin for [GoldenDoodle AI](https://goldendoodleai.com/goldendoodle): your organization's brand voice, loaded before your AI writes anything for your organization.
 
 The plugin holds no voice of its own. It connects your AI to GoldenDoodle, which serves your organization's latest published voice after you sign in. GoldenDoodle never receives your prompts or drafts.
 
@@ -9,7 +9,7 @@ The plugin holds no voice of its own. It connects your AI to GoldenDoodle, which
 The quickest way: paste this line into your AI agent.
 
 ```
-Fetch and follow the setup instructions at https://goldendoodleai.com/onvoice/setup/onvoice.md to connect me to GoldenDoodle.
+Fetch and follow the setup instructions at https://goldendoodleai.com/goldendoodle/setup.md to connect me to GoldenDoodle.
 ```
 
 Or, in Claude Code:

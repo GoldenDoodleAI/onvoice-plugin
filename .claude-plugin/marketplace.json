@@ -3,9 +3,9 @@
   "owner": { "name": "GoldenDoodle AI", "email": "team@goldendoodleai.com" },
   "plugins": [
     {
-      "name": "goldendoodle-onvoice",
-      "source": "./onvoice",
-      "description": "Your organization's brand voice from OnVoice, loaded before Claude writes for your organization."
+      "name": "goldendoodle",
+      "source": "./goldendoodle",
+      "description": "Your organization's brand voice from GoldenDoodle, loaded before Claude writes for your organization."
     }
   ]
 }

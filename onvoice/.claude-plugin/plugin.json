@@ -1,7 +1,0 @@
-{
-  "name": "goldendoodle-onvoice",
-  "description": "Your organization's brand voice from OnVoice by GoldenDoodle AI, loaded before Claude writes anything for your organization.",
-  "version": "0.1.0",
-  "author": { "name": "GoldenDoodle AI", "email": "team@goldendoodleai.com" },
-  "homepage": "https://goldendoodleai.com/onvoice"
-}

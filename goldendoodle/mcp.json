@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "goldendoodle-onvoice": {
+    "goldendoodle": {
       "type": "streamable-http",
-      "url": "https://mcp.goldendoodleai.com/onvoice"
+      "url": "https://mcp.goldendoodleai.com/goldendoodle"
     }
   }
 }
